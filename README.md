@@ -1,8 +1,8 @@
 # Hourly Solana Trading Bot — Starter Book, Momentum Rotation, Cash When Nothing Trends
 
-![make.fun bounty](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)
-![rank](https://make.fun/badge/yylunpdo/u-vinzsenzo-hourly-solana-trading-5475075b/rank.svg)
-![reward](https://make.fun/badge/yylunpdo/u-vinzsenzo-hourly-solana-trading-5475075b/reward.svg)
+[![make.fun · u-vinzsenzo-hourly-solana-trading-5475075b](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/yylunpdo/u-vinzsenzo-hourly-solana-trading-5475075b/rank.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/yylunpdo/u-vinzsenzo-hourly-solana-trading-5475075b/reward.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
 
 Entry for the make.fun bounty
 [Hourly Solana Trading Bot Sprint](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b)
@@ -35,7 +35,9 @@ to the dev window.
    cash. At most four symbols are held, sized by score, capped at
    20% each. Total exposure follows breadth and trend strength
    (~80% when many symbols trend strongly, ~14% for one weak
-   qualifier, cash when nothing qualifies). Only material changes
+   qualifier, and fully in cash when nothing qualifies — capital
+   preservation beats forcing a trade in a tape with no trend).
+   Only material changes
    (target vs current weight over 4% of equity) are traded, so fees
    are not spent on noise; sells go first and the buys they fund
    follow on the next bar.
